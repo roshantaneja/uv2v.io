@@ -8,7 +8,7 @@ export default function About() {
         <title>About Me - Yuvraj Taneja</title>
         <meta
           name="description"
-          content="Learn more about Yuvraj Taneja, a junior at Sacred Heart Preparatory passionate about technology and humanitarian work."
+          content="Learn more about Yuvraj Taneja, an EECS student and Regents' Scholar at UC Berkeley working on machine learning, AI systems, and humanitarian technology."
         />
         <link rel="icon" href="/favicon.ico" />
       </Head>
@@ -19,7 +19,8 @@ export default function About() {
         <section className={styles.section}>
           <p>
             Hi, I'm Yuvraj Taneja! I'm a Regents' Scholar at UC Berkeley EECS with a passion for technology, robotics, and
-            humanitarian work. My work focuses on using machine learning and technology to solve real-world challenges.
+            humanitarian work. My work focuses on using machine learning and technology to solve real-world challenges, from
+            mapping Maasai communities in satellite imagery to building AI systems for product discovery at Arbor.
           </p>
         </section>
 
@@ -49,9 +50,21 @@ export default function About() {
         <section className={styles.section}>
           <h2>Leadership & Activities</h2>
           <ul className={styles.interestsList}>
+            <li>Applied AI Research & Engineering, Arbor (2026 - present)</li>
             <li>Intern, Harvard Spatial Data Lab (Nov 2024 - Aug 2026)</li>
             <li>Youth President, Maji Wells (2022 - present)</li>
             <li>Robotics Captain, Sacred Heart Preparatory (2024 - 2025)</li>
+          </ul>
+        </section>
+
+        <section className={styles.section}>
+          <h2>Publications & Talks</h2>
+          <ul className={styles.interestsList}>
+            <li>Presenter, NeurIPS 2024, Vancouver (ML for Social Impact award)</li>
+            <li>Keynote, ML for Earth Observation (ML4EO) 2024, University of Exeter</li>
+            <li>Poster, AICC @ EurIPS 2025, Copenhagen</li>
+            <li><a href="https://nhsjs.com/wp-content/uploads/2024/12/Image-Classification-on-Satellite-Imagery-for-Sustainable-Water-Harvesting-Placement-in-Indigenous-Communities-of-Northern-Tanzania.pdf" target="_blank" rel="noopener noreferrer" style={{color: '#F59E0B'}}>Image Classification on Satellite Imagery for Sustainable Water Harvesting Placement</a>, NHSJS (Dec 2024)</li>
+            <li><a href="https://nhsjs.com/wp-content/uploads/2024/10/Evaluating-the-Impact-of-Water-Harvesting.pdf" target="_blank" rel="noopener noreferrer" style={{color: '#F59E0B'}}>Evaluating the Impact of Water Harvesting for 4500+ Maasai</a>, NHSJS (2024)</li>
           </ul>
         </section>
 
@@ -64,6 +77,7 @@ export default function About() {
             <li>Python, Java, C++, JavaScript, TypeScript, SQL</li>
             <li>PyTorch, TensorFlow, Node.js, Pandas, NumPy, Scikit-learn</li>
             <li>Google Earth Engine, ArcGIS, MongoDB, Google Cloud APIs, Git</li>
+            <li>LLM pipelines, embeddings, multi-agent systems, Ollama</li>
             <li>Machine Learning & AI</li>
           </ul>
         </section>

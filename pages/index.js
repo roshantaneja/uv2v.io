@@ -20,7 +20,7 @@ export default function Home() {
     </h1>
 
     <p className={styles.description}>
-      I'm an Electrical Engineering & Computer Sciences student and Regents' Scholar at UC Berkeley, passionate about technology, machine learning, and humanitarian work. I'm deeply involved in computer science, machine learning, and water accessibility projects.
+      I'm an Electrical Engineering & Computer Sciences student and Regents' Scholar at UC Berkeley, passionate about technology, machine learning, and humanitarian work. I currently do applied AI research and engineering at Arbor, building an experimental reverse product search engine, and I spent two years at the Harvard Spatial Data Lab using satellite imagery and machine learning to map water access.
     </p>
 
     <p className={styles.description}>
@@ -31,7 +31,12 @@ export default function Home() {
     <div className={styles.grid}>
       <a href="https://map.uv2v.io" className={styles.card}>
         <h2>Interactive Rainwater Harvesting Map &rarr;</h2>
-        <p>Interactive Map of Recently Deployed Rainwater Harvesting units in Tanzania!</p>
+        <p>Interactive map of the rainwater harvesting units we've deployed in Tanzania!</p>
+      </a>
+
+      <a href="/Yuvraj Taneja Portfolio.pdf" target="_blank" rel="noopener noreferrer" className={styles.card}>
+        <h2>Technical Portfolio &rarr;</h2>
+        <p>Deep dives on my satellite-imagery CNN, reverse product search and private GPU inference at Arbor, ClauseWise, and hardware projects.</p>
       </a>
 
       <a href="https://github.com/yuvrajy/clausewise" target="_blank" rel="noopener noreferrer" className={styles.card}>
@@ -66,7 +71,7 @@ export default function Home() {
     <a href="https://nhsjs.com/wp-content/uploads/2024/12/Image-Classification-on-Satellite-Imagery-for-Sustainable-Water-Harvesting-Placement-in-Indigenous-Communities-of-Northern-Tanzania.pdf" className={styles.card}>
         <h2>Remote Sensing and Machine Learning for Water Accessibility in Maasai Regions &rarr;</h2>
         <p>- Winner NeurIPS 2024 [Machine Learning for Social Impact High School Track]</p>
-        <p>- Presented at NeurIPS Convention 2024 in Vancouver</p>
+        <p>- Presented at NeurIPS 2024 in Vancouver</p>
         <p>- US Patent Pending Number 63/703,232 “Dwelling Detection in Satellite Image Data Using a Model”</p>
         <p>- Presented at ML4EO 2024 Conference at Univ. of Exeter UK</p>
         <p>- Published in National High School Journal of Science [Dec 2024]</p>
